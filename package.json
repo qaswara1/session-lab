@@ -1,0 +1,17 @@
+{
+  "name": "session-lab",
+  "version": "1.0.0",
+  "description": "Shopping cart server with sessions",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "type": "commonjs",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "dotenv": "^18.0.10",
+    "express": "^4.22.3",
+    "express-session": "^1.19.0",
+    "mysql2": "^3.27.0"
+  }
+}
